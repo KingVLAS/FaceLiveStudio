@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd /c \"C:\\\\Users\\\\User\\\\Documents\\\\FaceLiveStudio\\\\backend\\\\.venv\\\\Scripts\\\\activate.bat && python -c \\\\\"import cv2, mediapipe as mp, onnxruntime as ort; print\\('cv2:', cv2.__version__\\); print\\('mediapipe:', mp.__version__\\); print\\('onnxruntime:', ort.__version__\\); print\\('TODO OK'\\)\\\\\"\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\User\\\\Documents\\\\FaceLiveStudio\\\\backend\\\\app\\\\routes\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\User\\\\Documents\\\\FaceLiveStudio\\\\backend\\\\app\\\\services\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\User\\\\Documents\\\\FaceLiveStudio\\\\local_data\\\\golden_tests\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\User\\\\Documents\\\\FaceLiveStudio\\\\frontend\\\\src\\\\pages\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\User\\\\Documents\\\\FaceLiveStudio\\\\frontend\\\\src\\\\api\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\User\\\\Documents\\\\FaceLiveStudio\\\\frontend\\\\src\\\\components\")",
+      "Bash(backend\\\\.venv\\\\Scripts\\\\python.exe -c \"import onnxruntime as ort; print\\('Providers:', ort.get_available_providers\\(\\)\\); print\\('Version:', ort.__version__\\)\")",
+      "PowerShell(nvidia-smi --query-gpu=name,driver_version,memory.total --format=csv,noheader)"
+    ]
+  }
+}

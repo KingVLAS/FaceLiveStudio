@@ -1,0 +1,39 @@
+# Python
+backend/.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.cache/
+
+# Modelos IA — demasiado grandes para GitHub (>100MB)
+*.onnx
+*.pt
+*.pth
+*.pkl
+
+# Datos locales generados en runtime
+local_data/golden_tests/
+local_data/temp/
+local_data/logs/
+local_data/projects/
+
+# Diagnóstico screenshots (binarios grandes)
+diagnostico_capturadora_screenshot.png
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/settings.json
+*.swp
+*~
+
+# NOTA: .env y firebase/serviceAccountKey.json se incluyen intencionalmente (repo de tesis/test)
